@@ -1,2 +1,2 @@
-# msc-act-man
+# msc-actuarial
 MSc Actuarial Management
